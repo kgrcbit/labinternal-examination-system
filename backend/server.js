@@ -10,7 +10,8 @@ const app = express();
 
 const allowedOrigins = [
   'http://localhost:3000', // Local React app
-  'https://virtualexam-bridge-frontend.onrender.com' // Render frontend
+  'https://virtualexam-bridge-frontend.onrender.com', // Old Render frontend
+  'https://labinternal-examination-system-1.onrender.com' // New Render frontend
 ];
 
 
